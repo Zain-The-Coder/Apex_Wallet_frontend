@@ -36,7 +36,7 @@ const handleThemeChange = (mode) => {
 
   // Developer settings state
   const [apiUrl, setApiUrl] = useState(
-    localStorage.getItem('baseURL') || 'https://github.com/Zain-The-Coder/Apex_Wallet_frontend'
+    localStorage.getItem('baseURL') || 'https://apexwalletbackend-production.up.railway.app'
   );
   const [devSuccess, setDevSuccess] = useState('');
 
