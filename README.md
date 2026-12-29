@@ -118,7 +118,7 @@ npm install
 ```
 
 ### 2. Configure Backend URL
-By default, the frontend connects to the production backend: `https://apexwalletbackend-production.up.railway.app`.
+By default, the frontend connects to the production backend: `https://apex-wallet-backend-o636.onrender.com`.
 
 To point to a local backend, you can set the `baseURL` in your browser console or `localStorage`:
 ```javascript

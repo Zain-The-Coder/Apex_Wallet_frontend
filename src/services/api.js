@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: localStorage.getItem('baseURL') || 'https://apexwalletbackend-production-37ea.up.railway.app/',
+  baseURL: localStorage.getItem('baseURL') || 'https://apex-wallet-backend-o636.onrender.com',
   withCredentials: true,
 });
 
